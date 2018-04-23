@@ -1,3 +1,5 @@
+# Pester
+
 ## Mock
 ````
 function Get-ServiceState{
@@ -5,7 +7,7 @@ function Get-ServiceState{
     param(
         $Name
     )
-    $ret = Get-WmiObject -Class win32_service -Filter "name='$Name'" -ErrorAction SilentlyContinue
+    $ret = Get-WmiObject -Class win32_service -Filter "name='$Name'"
     write-host "Function Get-ServiceState: $($ret.Name) = $($ret.State)"
     return $ret.State
 
