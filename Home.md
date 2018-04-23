@@ -1,4 +1,4 @@
-Mock## 
+## Mock
 function Get-SpecifiedService{
     [CmdletBinding()]
     param(
