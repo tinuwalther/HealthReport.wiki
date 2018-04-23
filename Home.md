@@ -41,6 +41,7 @@ Describe "Mock specified service state" {
 ### Output
 ````
 Describing Mock specified service state
- [+] Netlogon returns Running 1.5s
- [+] Netlogon returns Stopped 252ms
+VERBOSE: Function Get-ServiceState: Netlogon = Stopped
+ [+] Netlogon returns Running 333ms
+ [+] Netlogon returns Stopped 24ms
 ````
