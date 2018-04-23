@@ -1,6 +1,8 @@
 # Pester
 
 ## Mock
+Mocks the behavior of an existing command with an alternate implementation.   
+### Code
 ````
 function Get-ServiceState{
     [CmdletBinding()]
@@ -29,7 +31,7 @@ Describe "Mock specified service state" {
 
 }
 ````
-## Output
+### Output
 ````
 Describing Mock specified service state
  [+] Netlogon returns Running 1.5s
