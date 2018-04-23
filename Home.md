@@ -29,3 +29,7 @@ Describe "Mock specified service state" {
 
 }
 ````
+
+Describing Mock specified service state
+ [+] Netlogon returns Running 1.5s
+ [+] Netlogon returns Stopped 252ms
