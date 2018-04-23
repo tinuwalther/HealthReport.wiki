@@ -16,25 +16,16 @@ function Get-ServiceState{
 Describe "Mock specified service state" {
 
     $ServiceName = 'Netlogon'
-    $result = Get-ServiceState -Name $ServiceName
 
-    Context "Mock with 'should be running'" {
-        
-        Mock Get-SpecifiedService {return 'Running'}
+    It "$ServiceName returns Running" {
+        Mock Get-ServiceState -Name $ServiceName { 'Running' }
+	    Get-ServiceState -Name $ServiceName | Should be 'Running'
+	}
 
-        It "$ServiceName returns $result" {
-	        $result | Should be 'Running'
-	    }
-    }
-
-    Context "Mock with 'should be stopped'" {
-        
-        Mock Get-SpecifiedService {return 'Stopped'}
-
-        It "$ServiceName returns $result" {
-	        $result | Should be 'Stopped'
-	    }
-    }
+    It "$ServiceName returns Stopped" {
+        Mock Get-ServiceState -Name $ServiceName { 'Stopped' }
+	    Get-ServiceState -Name $ServiceName  | Should be 'Stopped'
+	}
 
 }
 ````
