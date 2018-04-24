@@ -1,6 +1,10 @@
 # Pester
 Test Scripts and Infrastructure with Pester.  
 
+## Installation
+https://www.powershellgallery.com/packages/Pester/4.1.0    
+Install-Module -Name Pester -RequiredVersion 4.1.0    
+
 ## Mock
 Mocks the behavior of an existing command with an alternate implementation.   
 
