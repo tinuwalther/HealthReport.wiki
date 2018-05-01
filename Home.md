@@ -5,6 +5,12 @@ Test Scripts and Infrastructure with Pester.
 https://www.powershellgallery.com/packages/Pester    
 Install-Module -Name Pester -RequiredVersion 4.3.1 -Force -SkipPublisherCheck    
 
+## Using New-Fixture
+New-Fixture is a cmdlet that is shipped within the pester module. It allows us to pre-create an empty script together with an empty test file. It is the fastest way to get you started from scratch.    
+
+To create our first PowerShell pester test, it is as easy as calling New-Fixture like this:   
+`New-Fixture -Path C:\Scripting\Function -Name Scriptname`
+
 ## Mock
 Mocks the behavior of an existing command with an alternate implementation.   
 
